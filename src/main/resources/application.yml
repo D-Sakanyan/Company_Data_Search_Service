@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5434/companysearch
+    username: user
+    password: pass
+  jpa:
+    hibernate:
+      ddl-auto: validate
